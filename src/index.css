@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-royal-purple: #4B1D8F;
+  --color-rich-violet: #6D3AEF;
+  --color-lavender-glow: #B794F6;
+  --color-bg-dark-start: #12081F;
+  --color-bg-dark-end: #1D1033;
+}
+
+/* Custom styles for luxury agency aesthetic */
+html {
+  scroll-behavior: smooth;
+  background-color: #12081F;
+  color: #f3f4f6;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: radial-gradient(ellipse at top, #1D1033 0%, #12081F 80%);
+}
+
+/* Custom scrollbar and glassmorphism */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12081F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4B1D8F;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6D3AEF;
+}
+
+.glass-card {
+  background: rgba(18, 8, 31, 0.5);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(183, 148, 246, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(75, 29, 143, 0.15);
+}
+
+.glow-hover {
+  transition: all 0.5s ease;
+}
+
+.glow-hover:hover {
+  border-color: rgba(183, 148, 246, 0.4);
+  box-shadow: 0 0 25px rgba(109, 58, 239, 0.35);
+  transform: translateY(-4px);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 40%, #B794F6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.accent-text-gradient {
+  background: linear-gradient(135deg, #B794F6 0%, #6D3AEF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  html, body, div, button, a, .cursor-none {
+    cursor: auto !important;
+  }
+}

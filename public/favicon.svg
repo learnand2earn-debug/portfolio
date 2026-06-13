@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12081F" />
+      <stop offset="100%" stop-color="#1D1033" />
+    </linearGradient>
+    
+    <!-- Text / Border Gradient -->
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4B1D8F" />
+      <stop offset="50%" stop-color="#6D3AEF" />
+      <stop offset="100%" stop-color="#B794F6" />
+    </linearGradient>
+
+    <!-- Subtle Glow Shadow filter -->
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#6D3AEF" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Base Card Shape -->
+  <rect width="90" height="90" x="5" y="5" rx="22" fill="url(#bgGrad)" stroke="url(#brandGrad)" stroke-width="3" />
+  
+  <!-- Outer glowing circle to match VFX theme -->
+  <circle cx="50" cy="50" r="38" fill="none" stroke="#6D3AEF" stroke-width="1" stroke-dasharray="4, 4" opacity="0.4" />
+
+  <!-- Monogram Logo text -->
+  <text x="50%" y="54%" 
+        dominant-baseline="middle" 
+        text-anchor="middle" 
+        font-family="system-ui, -apple-system, sans-serif" 
+        font-weight="900" 
+        font-size="36" 
+        fill="url(#brandGrad)"
+        filter="url(#glow)">IM</text>
+</svg>
